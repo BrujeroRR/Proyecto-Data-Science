@@ -39,14 +39,6 @@ El objetivo es practicar un proceso **ETL + EDA** sobre un dataset de viajes tip
 
 ---
 
-## 🚀 Cómo usar
-1. Abrir el notebook en **Google Colab** (`ProyectoDSParte-Bebo-ETL-EDA-paso-a-paso.ipynb`).
-2. Cargar el dataset `ncr_ride_bookings.csv` en la misma carpeta.
-3. Ejecutar todas las celdas → se genera `ncr_ride_bookings_clean.csv`.
-4. Revisar los gráficos y conclusiones.
-
----
-
 ## 📈 Próximos pasos
 - Modelar probabilidad de cancelación.
 - Analizar diferencias de demanda por vehículo y método de pago.
